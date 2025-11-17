@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>La Guanábana — EN (Flipbook + English panel)</title>
+<style>
+  :root{--blue:#0b74de;}
+  body{font-family:Inter,Arial,sans-serif;margin:0;background:#f4f6f8}
+  #wrap{display:flex;min-height:100vh;gap:0}
+  /* iframe area */
+  #viewer{flex:1;display:flex;align-items:stretch;justify-content:center;padding:12px}
+  iframe#flip{width:100%;height:100vh;border:0;max-width:1400px;border-radius:6px;box-shadow:0 8px 30px rgba(10,30,60,0.08)}
+  /* sidebar */
+  #side{width:420px;max-width:42vw;background:#fff;border-left:1px solid #e6eef9;box-shadow:-6px 0 24px rgba(9,30,60,0.03);overflow:auto;transition:transform .28s ease;transform:translateX(0)}
+  #side.hidden{transform:translateX(100%);position:fixed;right:0;top:0;height:100vh;z-index:9999}
+  #side header{background:linear-gradient(90deg,var(--blue),#0066bb);color:#fff;padding:14px;font-weight:700;display:flex;align-items:center;justify-content:space-between}
+  #side .content{padding:16px;color:#111;line-height:1.5}
+  .toggleBtn{position:fixed;right:18px;bottom:18px;z-index:10001;background:var(--blue);color:#fff;border:0;padding:12px 16px;border-radius:999px;cursor:pointer;box-shadow:0 10px 30px rgba(11,116,222,0.18)}
+  .small{font-size:13px;color:#666}
+  h2{margin:8px 0 6px;font-size:18px}
+  h3{margin:10px 0;font-size:15px}
+  pre{background:#fafafa;border:1px dashed #eee;padding:10px;overflow:auto;font-size:13px}
+  table.nutri{width:100%;border-collapse:collapse;margin-top:8px}
+  table.nutri td, table.nutri th{border:1px solid #e6eef9;padding:6px;text-align:left;font-size:14px}
+  .actions{display:flex;gap:8px;align-items:center}
+  .btn{background:var(--blue);color:#fff;border:0;padding:8px 10px;border-radius:8px;cursor:pointer}
+  .btn.secondary{background:#f1f4f9;color:#0b74de;border:1px solid #dfeaf8}
+  footer.sidefoot{padding:12px;background:#fbfdff;border-top:1px solid #eef6ff;text-align:center;font-size:13px;color:#666}
+  .toc a{color:var(--blue);text-decoration:none}
+</style>
+</head>
+<body>
+
+<div id="wrap">
+  <div id="viewer">
+    <iframe id="flip" src="https://heyzine.com/flip-book/ed58b5ae6f.html" title="La Guanábana - Flipbook" loading="lazy"></iframe>
+  </div>
+
+  <aside id="side" class="hidden" aria-hidden="true">
+    <header>
+      <div>English — "La Guanábana" (translation)</div>
+      <div class="actions">
+        <button id="closeSide" class="btn secondary">Close</button>
+      </div>
+    </header>
+
+    <div class="content" id="sideContent">
+      <!-- Table of contents quick links -->
+      <div class="toc small">Jump to: 
+        <a href="#intro">Intro</a> · 
+        <a href="#history">History</a> · 
+        <a href="#benefits">Benefits</a> · 
+        <a href="#nutrition">Nutrition table</a> · 
+        <a href="#recipe">Vitadermis recipe</a> · 
+        <a href="#credits">Credits</a>
+      </div>
+
+      <hr/>
+
+      <section id="intro">
+        <h2>Introduction</h2>
+        <p>The present magazine was created to showcase the versatility of the soursop (Annona muricata) — a fruit that transcends the boundaries of science, culture, art, and human wellbeing. With an interdisciplinary approach, it seeks to connect different areas of knowledge such as natural sciences, physical education, arts, and culture, demonstrating how a single element of nature can inspire projects, learning experiences, and expressions across multiple fields.</p>
+        <p>Each section invites readers to discover a different facet: from its history and nutritional value to its relationship with health, sports, and art. Thus, the soursop becomes a symbol that unites academic knowledge with creativity, reflecting how the natural and human worlds can collaborate to generate wellbeing, reflection, and beauty.</p>
+      </section>
+
+      <section id="history">
+        <h2>History & Origin</h2>
+        <p>The scientific name Annona muricata does not have a precise point of origin. However, archaeological evidence indicates that soursop was present in pre-Hispanic Peru.</p>
+        <p>The soursop is cultivated in temperate regions of Asia, the Caribbean, and other areas. The soursop tree was one of the first fruit trees transported from the Americas to the tropics of the Old World through Spanish trade in early dates.</p>
+      </section>
+
+      <section id="benefits">
+        <h2>Benefits of Soursop</h2>
+        <p>According to Healthline (2024), soursop is rich in antioxidants, which help strengthen the immune system, aid digestion, and protect cells in the body. It also contains minerals such as potassium and magnesium, important for muscular and cardiovascular health. In some regions it is consumed as a refreshing beverage that promotes relaxation.</p>
+        <h3>Curiosities</h3>
+        <ul>
+          <li>Soursop flowers attract pollinating bats — their scent is adapted to bring nocturnal pollinators.</li>
+          <li>The fruit’s peduncle is fragile, which means high winds may knock fruit off the tree.</li>
+          <li>Each fruit is unique: no two soursops have the same shape, number of seeds, weight, color, size, or thorn pattern — appearance depends on nutrition and climate conditions during growth.</li>
+        </ul>
+      </section>
+
+      <section id="uses">
+        <h2>Uses</h2>
+        <p>Soursop is widely used in tropical cuisine owing to its sweet, mild flavor. Its pulp is eaten fresh or used to make juices, ice creams, sweets, and desserts. It is also processed into frozen pulp for the food industry. In some regions, leaves are prepared as traditional infusions, and fruit remnants can be composted to enrich soils in sustainable farming.</p>
+      </section>
+
+      <section id="characteristics">
+        <h2>Characteristics</h2>
+        <p>Annona muricata is a small evergreen tree reaching between 4 and 10 meters. Its crown is rounded and leaves are simple, glossy dark green. The fruit is medium to large, oval or heart-shaped, with a green rind covered in soft spines. Inside it contains white, juicy pulp with a sweet-tart flavor and several smooth black seeds that are not consumed. The species grows best in warm, humid climates, especially low tropical zones.</p>
+      </section>
+
+      <section id="nutrition">
+        <h2>Nutrition (per 100 g)</h2>
+        <table class="nutri" aria-label="Nutritional table">
+          <tr><th>Nutrient</th><th>Amount</th></tr>
+          <tr><td>Calories</td><td>66 kcal</td></tr>
+          <tr><td>Total fat</td><td>0.3 g</td></tr>
+          <tr><td>Carbohydrates</td><td>16.8 g</td></tr>
+          <tr><td>Protein</td><td>1 g</td></tr>
+          <tr><td>Fiber</td><td>3.3 g</td></tr>
+          <tr><td>Potassium</td><td>278 mg</td></tr>
+          <tr><td>Sodium</td><td>14 mg</td></tr>
+          <tr><td>Phosphorus</td><td>27 mg</td></tr>
+          <tr><td>Magnesium</td><td>21 mg</td></tr>
+          <tr><td>Calcium</td><td>14 mg</td></tr>
+          <tr><td>Iron</td><td>0.6 mg</td></tr>
+          <tr><td>Vitamin C</td><td>21 mg</td></tr>
+        </table>
+        <p class="small">Source: Botanical-Online (translated values shown).</p>
+      </section>
+
+      <section id="cultivo">
+        <h2>Planting & Care</h2>
+        <p>To cultivate soursop, a warm, humid environment is required. The tree performs best in areas with average temperatures between 25–30°C and well-drained, loamy soils. Start with a fresh seed or young seedling in a shaded area for the first weeks. When plants reach 25–40 cm height, transplant to the field with spacing of 4–6 meters to allow crowns to develop without competition for light.</p>
+        <p>Water regularly in small amounts, especially during dry periods. Light pruning helps control shape and airflow, reducing fungal disease incidence. Organic fertilization (compost, vermicompost, mature manure) improves soil structure and water retention.</p>
+      </section>
+
+      <section id="conservation">
+        <h2>Conservation & Storage</h2>
+        <p>Soursop is delicate post-harvest due to its high internal moisture and soft pulp. It ripens and spoils quickly if not stored properly. Ideally, allow slight ripening at room temperature then refrigerate at 10–15°C to extend shelf life 4–7 days. For longer storage, remove pulp and freeze in airtight containers.</p>
+      </section>
+
+      <section id="plagas">
+        <h2>Pests & Diseases</h2>
+        <p>Main pests include fruit flies (Anastrepha spp.), soursop weevil (Bephratelloides spp.), mites and aphids. Common diseases are anthracnose and root rot (caused by excessive soil moisture).</p>
+      </section>
+
+      <section id="products">
+        <h2>Derived Products</h2>
+        <p>Common products include juices, frozen pulp, nectars, antioxidant extracts, and leaf-based topical ointments used externally.</p>
+      </section>
+
+      <section id="recipe">
+        <h2>Vitadermis — Recipe & Procedure</h2>
+        <p><strong>Ingredients</strong></p>
+        <ul>
+          <li>10 fresh, clean soursop leaves</li>
+          <li>120 ml oil (olive or coconut)</li>
+          <li>40 g cocoa butter</li>
+          <li>10 ml liquid vitamin E</li>
+        </ul>
+        <p><strong>Procedure (summary)</strong></p>
+        <ol>
+          <li>Macerate chopped leaves in oil over very low heat for 25–30 minutes (do not boil). Strain to obtain a light green oil.</li>
+          <li>Melt cocoa butter in a double boiler.</li>
+          <li>Mix the infused oil with melted cocoa butter and stir well.</li>
+          <li>When mixture cools to warm, add vitamin E and mix.</li>
+          <li>Pour into jars and let solidify.</li>
+        </ol>
+      </section>
+
+      <section id="sport">
+        <h2>Soursop & Swimming</h2>
+        <p>Soursop provides antioxidants and simple carbohydrates helpful for muscle recovery and hydration in swimmers. Leaf preparations are used in topical ointments with anti-inflammatory properties for post-exercise relief.</p>
+      </section>
+
+      <section id="credits">
+        <h2>Credits</h2>
+        <p>Editorial team: Alex José Bravo Silva (label design), Kevin Andrés Castrillón Jaramillo (editorial lead, researcher, writer, video creator), Paulina Puerta Villada (assistant editor), Elizabeth Restrepo Cataño (art concept).</p>
+        <p>Institution: Filiberto Restrepo Sierra School. Grade: Ninth One. 2025 — Maceo, Antioquia.</p>
+      </section>
+
+      <footer class="sidefoot">
+        This is a translation (English, US) of the descriptive content of the magazine. The original design, images, QR codes and references remain unchanged in the flipbook at the left. Bibliography and reference list have been kept in Spanish as requested.
+      </footer>
+
+    </div>
+  </aside>
+</div>
+
+<button id="toggle" class="toggleBtn" aria-pressed="false">Show English</button>
+
+<script>
+  const side = document.getElementById('side');
+  const toggle = document.getElementById('toggle');
+  const closeSide = document.getElementById('closeSide');
+
+  function openSide(){
+    side.classList.remove('hidden');
+    side.setAttribute('aria-hidden','false');
+    toggle.textContent='Hide English';
+    toggle.setAttribute('aria-pressed','true');
+  }
+  function closeSideFunc(){
+    side.classList.add('hidden');
+    side.setAttribute('aria-hidden','true');
+    toggle.textContent='Show English';
+    toggle.setAttribute('aria-pressed','false');
+  }
+  toggle.addEventListener('click', ()=>{
+    if(side.classList.contains('hidden')) openSide(); else closeSideFunc();
+  });
+  closeSide.addEventListener('click', closeSideFunc);
+
+  // keyboard shortcut: 'E' toggles english panel
+  document.addEventListener('keydown', (e)=> {
+    if(e.key === 'e' || e.key === 'E') toggle.click();
+  });
+
+  // Accessibility: focus management
+  toggle.addEventListener('keydown', (e)=>{
+    if(e.key === 'Enter') toggle.click();
+  });
+</script>
+
+
+<!-- ======= AI ASSISTANT (Español, basado en la revista) ======= -->
+<style>
+  #ai-btn { position: fixed; bottom: 90px; right: 20px; background: #0b74de; color: #fff; border: none; padding: 12px 18px; border-radius: 40px; cursor: pointer; z-index: 999999; box-shadow: 0 6px 18px rgba(0,0,0,0.20); font-family: Arial; font-size: 15px;}
+  #ai-box { position: fixed; bottom: 140px; right: 20px; width: 360px; height: 520px; background: #fff; border-radius: 14px; box-shadow: 0 8px 28px rgba(0,0,0,0.25); display: none; flex-direction: column; z-index: 999999; font-family: Arial;}
+  #ai-header { background: linear-gradient(90deg, #0b74de, #0066bb); padding: 12px; color: white; font-weight: bold; border-radius: 14px 14px 0 0; display:flex;align-items:center;justify-content:space-between;}
+  #ai-messages { flex: 1; overflow-y: auto; padding: 12px; background: #f7f9fc; }
+  .ai-msg { padding: 8px 10px; border-radius: 10px; margin-bottom: 8px; max-width: 88%; line-height: 1.45; word-break:break-word; }
+  .ai-user { background: #0b74de; color: white; margin-left: auto; display:inline-block; }
+  .ai-bot { background: #ecf1f7; color: #111; margin-right: auto; display:inline-block; }
+  #ai-input-area { padding: 10px; display: flex; gap: 6px; border-top: 1px solid #ddd; }
+  #ai-input { flex: 1; padding: 9px; border-radius: 8px; border: 1px solid #ccc; }
+  #ai-send { padding: 9px 13px; border: none; background: #0b74de; color: white; border-radius: 8px; cursor: pointer;}
+  .ai-suggests{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+  .ai-suggests button{background:#fff;border:1px solid #e2eefb;padding:6px 8px;border-radius:8px;cursor:pointer;color:#0b74de}
+</style>
+
+<button id="ai-btn" aria-label="Abrir asistente">IA</button>
+
+<div id="ai-box" role="dialog" aria-label="Asistente de la revista">
+  <div id="ai-header">
+    <div>Asistente — La Guanábana</div>
+    <button id="ai-close" style="background:transparent;border:0;color:#fff;cursor:pointer;font-weight:700">X</button>
+  </div>
+
+  <div id="ai-messages" aria-live="polite">
+    <div class="ai-msg ai-bot">Hola 👋 — soy el asistente de la revista. Pregúntame sobre historia, beneficios, siembra, conservación, plagas, productos, Vitadermis, natación, nutrición o cualquier parte de la revista.</div>
+
+    <div class="ai-suggests" id="ai-suggests">
+      <button data-q="resumen">Dame un resumen general</button>
+      <button data-q="beneficios">Beneficios</button>
+      <button data-q="siembra">Siembra y cuidado</button>
+      <button data-q="receta">Receta Vitadermis</button>
+      <button data-q="nutricional">Tabla nutricional</button>
+      <button data-q="plagas">Plagas y enfermedades</button>
+    </div>
+  </div>
+
+  <div id="ai-input-area">
+    <input type="text" id="ai-input" placeholder="Escribe tu pregunta..." aria-label="Pregunta"/>
+    <button id="ai-send">Enviar</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  const btn = document.getElementById('ai-btn');
+  const box = document.getElementById('ai-box');
+  const close = document.getElementById('ai-close');
+  const msgs = document.getElementById('ai-messages');
+  const input = document.getElementById('ai-input');
+  const send = document.getElementById('ai-send');
+  const suggests = document.getElementById('ai-suggests');
+
+  btn.addEventListener('click', ()=> { 
+    box.style.display = box.style.display === 'flex' ? 'none' : 'flex'; 
+    if(box.style.display==='flex') input.focus(); 
+  });
+
+  close.addEventListener('click', ()=> { 
+    box.style.display='none'; 
+    btn.focus(); 
+  });
+
+  send.addEventListener('click', handleSend);
+  input.addEventListener('keydown', e=>{ if(e.key==='Enter') handleSend(); });
+
+  suggests.addEventListener('click', ev=>{
+    const b=ev.target.closest('button');
+    if(!b) return;
+    processQuery(b.getAttribute('data-q'));
+  });
+
+  function append(text, who='bot'){
+    const d=document.createElement('div');
+    d.className='ai-msg '+(who==='user'?'ai-user':'ai-bot');
+    d.textContent=text;
+    msgs.appendChild(d);
+    msgs.scrollTop=msgs.scrollHeight;
+  }
+
+  const KB = [
+    {id:'intro', title:'Introducción', text:"La revista muestra la versatilidad de la guanábana desde ciencia, cultura, arte y bienestar mediante un enfoque interdisciplinar."},
+    {id:'history', title:'Historia', text:"Tiene presencia prehispánica en Perú. Fue llevada desde América a Asia y África mediante comercio colonial."},
+    {id:'benefits', title:'Beneficios', text:"Rica en antioxidantes y vitamina C, ayuda al sistema inmune, digestión y aporta potasio y magnesio."},
+    {id:'curiosities', title:'Curiosidades', text:"Atrae murciélagos polinizadores. Cada fruto es único en forma, tamaño y semillas."},
+    {id:'uses', title:'Usos', text:"Se usa para jugos, helados, néctares, pulpa congelada e infusiones."},
+    {id:'characteristics', title:'Características', text:"Árbol de 4 a 10 m, fruto verde espinoso, pulpa blanca dulce-ácida. Clima cálido y húmedo."},
+    {id:'nutrition', title:'Valor nutricional', text:"Por 100g: 66 kcal, 0.3g grasa, 16.8g carbohidratos, 1g proteína, 3.3g fibra, potasio 278mg, vitamina C 21mg."},
+    {id:'planting', title:'Siembra', text:"Germina en sombra parcial. Trasplante a 25–40 cm. Riego ligero y constante. Abonos orgánicos."},
+    {id:'conservation', title:'Conservación', text:"Refrigerar 4–7 días a 10–15°C. Para uso prolongado, congelar pulpa."},
+    {id:'pests', title:'Plagas', text:"Mosca de la fruta, ácaros, pulgones, antracnosis y hongos de raíz."},
+    {id:'products', title:'Productos derivados', text:"Jugos, néctares, extractos antioxidantes, ungüentos de hojas."},
+    {id:'vitadermis', title:'Vitadermis', text:"10 hojas, 120 ml aceite, 40 g manteca, 10 ml vitamina E. Macerar hojas, mezclar manteca, añadir vitamina E y envasar."},
+    {id:'sport', title:'Natación', text:"Ayuda a recuperación muscular, hidratación y alivio antiinflamatorio."},
+    {id:'credits', title:'Créditos', text:"Kevin Andrés Castrillón (editor), Alex José Bravo, Paulina Puerta y Elizabeth Restrepo."},
+    {id:'summary', title:'Resumen', text:"Integración de historia, nutrición, cultivo, conservación, plagas, productos, Vitadermis y relación con educación física."}
+  ];
+
+  function tokenize(s){ return s.toLowerCase().replace(/[^\wáéíóúñü\s]/g,' ').split(/\s+/).filter(Boolean); }
+
+  function searchKB(query){
+    const tokens = tokenize(query);
+    const scored = KB.map(e=>{
+      const hay=(e.title+' '+e.text).toLowerCase();
+      let score=0;
+      tokens.forEach(t=>{ if(hay.includes(t)) score++; });
+      return {entry:e, score};
+    });
+    return scored.filter(s=>s.score>0).sort((a,b)=>b.score-a.score).map(s=>s.entry);
+  }
+
+  function buildAnswer(q){
+    const t=q.toLowerCase();
+
+    if(t.includes('resumen')) return KB.find(e=>e.id==='summary').text;
+    if(t.includes('receta')||t.includes('vitadermis')) return KB.find(e=>e.id==='vitadermis').text;
+    if(t.includes('nutric')) return KB.find(e=>e.id==='nutrition').text;
+    if(t.includes('autor')||t.includes('crédit')) return KB.find(e=>e.id==='credits').text;
+
+    const hits=searchKB(q);
+    if(hits.length===0) return "No encontré eso exactamente. Pregúntame por: beneficios, historia, siembra, plagas, Vitadermis o nutriente específico.";
+
+    return hits.slice(0,3).map(h=>h.title+': '+h.text).join('\n\n');
+  }
+
+  function processQuery(q){
+    append(q,'user');
+    setTimeout(()=>append(buildAnswer(q),'bot'),200);
+  }
+
+  function handleSend(){
+    const q=input.value.trim();
+    if(!q) return;
+    input.value='';
+    processQuery(q);
+  }
+})();
+</script>
+<!-- ===== END AI ASSISTANT ===== -->
+
+</body>
+</html>
